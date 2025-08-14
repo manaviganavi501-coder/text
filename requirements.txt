@@ -1,0 +1,6 @@
+streamlit
+ibm-watson
+pydub
+numpy
+pandas
+```
